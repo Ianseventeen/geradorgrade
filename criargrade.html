@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Grade perfeita</title>
+</head>
+<body>
+    <h1>Os 3 passos para a grade perfeita!</h1>
+    <p>1° passo: Identificar o que você deseja.</p>
+
+    <p>Você já sabe quantas matérias você quer fazer neste período?</p>
+
+    <button>Sim</button>
+    <button>Não</button>
+
+    <!--O usuário deve selecionar sim ou não, para aparecer o restante do site,
+    se ele selecionar que sim, irá direto para a página 4 do canvas, se não,
+    irá direto para a página 3 do canvas, que está logo abaixo -->
+
+
+
+<!--
+    Caso o usuário saiba a quantidade de matérias: 
+
+    <label for="numSelect">Insira a quantidade de matérias: </label>
+    <select id="numSelect" name="numSelect">
+        <option value="0">0</option>
+        <option value="1">1</option>
+        <option value="2">2</option>
+        <option value="3">3</option>
+        <option value="4">4</option>
+        <option value="5">5</option>
+        <option value="6">6</option>
+        <option value="7">7</option>
+        <option value="8">8</option>
+        <option value="9">9</option>
+        <option value="10">10</option>
+    </select>
+-->
+
+
+    <div class="container-formulario">
+        <div class="perguntaformulario">Quantas matérias faltam par você acabar?</div>
+        <div class="perguntaformulario">Em quantos períodos você deseja acabar?</div>
+        <div class="perguntaformulario">Quantas matérias faltantes necessitam de mais tempo de estudo?</div>
+    </div>
+
+    <div>
+        <label>dias desejados</label>
+        <button>
+            <img src="images/Calendario criado pelo gemini.png" width="320px" alt="Selecionar dias">
+        </button>
+
+        <div>
+            <label><input type="checkbox">Segunda</label>
+            <label><input type="checkbox">Terça</label>
+            <label><input type="checkbox">Quarta</label>
+            <label><input type="checkbox">Quinta</label>
+            <label><input type="checkbox">Sexta</label>
+            <label><input type="checkbox">Sábado</label>
+            <label><input type="checkbox">Domingo</label>
+        </div>
+    </div>
+
+    <div>
+        <h2>Faça um upload de suas matérias disponíveis aqui:
+            (em formato excel, se necessário, tire print das suas matérias e peçam ao 
+            chatgpt para passaram para excel)
+        </h2>
+        <img src="images/upload desenhado pelo gemini.png" alt="faça um upload aqui" width="320px">
+    </div>
+
+    <h2>Resultados disponíveis: </h2>
+    <img src="images/calendario semanal completo gemini.png" alt="resultado da grade" width="1200px">
+  
+
+</body>
+</html>
